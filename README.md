@@ -8,7 +8,7 @@ Native Android video & audio downloader powered by **yt-dlp** (Chaquopy / Python
 
 ## تحميل وتثبيت ملف APK على الهاتف / Download & Install APK
 
-1. افتح قسم **Releases** في يمين الصفحة (أو عبر الرابط `../../releases/latest`).
+1. افتح قسم **Releases** في يمين الصفحة (أو عبر الرابط `../../releases1/latest`).
 2. اضغط على ملف **`SocialVideoDownloader.apk`** لتحميله مباشرة على هاتفك الأندرويد (Android 7.0 فما فوق).
 3. افتح الملف لتثبيته (وعند الطلب، فعّل خيار السماح بالتثبيت من هذا المصدر).
 
