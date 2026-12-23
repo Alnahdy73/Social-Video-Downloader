@@ -1,0 +1,388 @@
+<resources>
+    <string name="app_name">Social Video Downloader</string>
+    <string name="app_subtitle_local">محرك yt-dlp + FFmpeg المحلي على الجهاز</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_extract">استخراج</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Input & Actions -->
+    <string name="url_input_label">رابط الفيديو</string>
+    <string name="url_input_placeholder">https://example.com/watch?v=...</string>
+    <string name="action_paste_url">لصق الرابط</string>
+    <string name="action_clear_url">مسح الرابط</string>
+    <string name="action_analyze">تحليل</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_open">فتح</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_rename">إعادة تسمية</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_delete_file">حذف الملف</string>
+    <string name="action_remove_history">إزالة السجل</string>
+    <string name="action_details">التفاصيل</string>
+    <string name="action_clear_failed">مسح الفاشلة</string>
+    <string name="action_settings">اللغة والمظهر</string>
+    <string name="action_engine_info">حالة المحرك</string>
+    <string name="action_download_options">خيارات التنزيل</string>
+    <string name="action_start_download">بدء التنزيل</string>
+    <string name="clipboard_empty">الحافظة فارغة أو لا تحتوي على نص</string>
+
+    <!-- States -->
+    <string name="empty_title">جاهز لتحليل وتنزيل أي رابط فيديو</string>
+    <string name="empty_description">ألصق رابط فيديو عام مدعوم (HTTPS) بالأعلى لاستخراج البيانات محلياً واختيار صيغة الفيديو أو الصوت وحفظه مباشرة على جهازك.</string>
+    <string name="badge_local_python">Python 3.11 + yt-dlp</string>
+    <string name="badge_no_backend">بدون خادم خارجي</string>
+    <string name="badge_bilingual">EN / AR RTL</string>
+    <string name="loading_title">جاري استخراج البيانات محلياً…</string>
+    <string name="loading_subtitle">يتم تشغيل yt-dlp على الجهاز بدون تنزيل الفيديو</string>
+    <string name="home_supported_platforms">المنصات المدعومة</string>
+    <string name="home_recent_downloads">المقاطع السابقة</string>
+    <string name="action_view_all">عرض الكل (%1$d)</string>
+    <string name="badge_ready_to_download">جاهز للتحميل بأعلى جودة</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_instagram">Insta</string>
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_x">X</string>
+    <string name="platform_facebook">FB</string>
+
+    <!-- Video Metadata -->
+    <string name="cd_video_thumbnail">معاينة الصورة المصغرة للفيديو</string>
+    <string name="cd_empty_illustration">رسم توضيحي لمحرك استخراج الفيديو المحلي</string>
+    <string name="label_duration">المدة</string>
+    <string name="label_platform">المنصة</string>
+    <string name="label_uploader">الناشر</string>
+    <string name="label_unknown">غير معروف</string>
+    <string name="label_formats_count">تم العثور على %1$d صيغة</string>
+    <string name="label_size_unavailable">الحجم غير متاح</string>
+    <string name="label_resolution_unavailable">الدقة غير متاحة</string>
+    <string name="label_approx_size">~%1$s</string>
+    <string name="label_fps">%1$s إطار/ث</string>
+    <string name="label_format_id">المعرف: %1$s</string>
+
+    <!-- Format Categories -->
+    <string name="tab_video_audio">فيديو + صوت (%1$d)</string>
+    <string name="tab_video_only">فيديو فقط (%1$d)</string>
+    <string name="tab_audio_only">صوت فقط (%1$d)</string>
+    <string name="badge_complete_stream">كامل</string>
+    <string name="badge_video_only_stream">فيديو فقط · بدون صوت</string>
+    <string name="badge_audio_only_stream">صوت فقط</string>
+    <string name="badge_needs_ffmpeg">يُدمج عبر FFmpeg</string>
+    <string name="empty_category_formats">لا توجد صيغ متاحة في هذا التصنيف.</string>
+
+    <!-- Format Selection Summary -->
+    <string name="selection_summary_title">خطة الصيغة المختارة</string>
+    <string name="selection_progressive">فيديو كامل بالصوت: %1$s</string>
+    <string name="selection_video_with_audio_pair">فيديو: %1$s + صوت: %2$s (دمج FFmpeg)</string>
+    <string name="selection_video_only_no_audio">فيديو فقط: %1$s — يتم إقران أفضل مسار صوت تلقائياً لدمج FFmpeg</string>
+    <string name="selection_audio_only">صوت فقط: %1$s</string>
+    <string name="selection_phase1_notice">تجري التنزيلات محلياً في الخلفية وتُحفظ مباشرة عبر MediaStore.</string>
+    <string name="action_clear_selection">إلغاء التحديد</string>
+
+    <!-- Download Options Sheet -->
+    <string name="sheet_download_options_title">خيارات التنزيل</string>
+    <string name="opt_container_label">صيغة الحاوية</string>
+    <string name="opt_destination_label">مكان الحفظ</string>
+    <string name="opt_dest_movies">الأفلام (SocialVideoDownloader)</string>
+    <string name="opt_dest_music">الموسيقى (SocialVideoDownloader)</string>
+    <string name="opt_paired_audio_label">مسار الصوت المقترن</string>
+    <string name="opt_auto_audio_none">لم يُعثر على مسار صوت منفصل متوافق</string>
+    <string name="opt_estimated_size">الحجم التقديري</string>
+    <string name="opt_resume_note">الإيقاف المؤقت يوقف النقل بأمان ويحتفظ بالملف الجزئي لدعم الاستئناف عبر HTTP Range متى دعم الخادم ذلك؛ وإلا يُعاد البدء بأمان.</string>
+    <string name="opt_ffmpeg_ready">محرك الدمج FFmpeg جاهز (%1$s)</string>
+    <string name="opt_ffmpeg_missing">FFmpeg غير متاح على هذا الجهاز — يرجى اختيار صيغة فيديو + صوت كاملة.</string>
+    <string name="msg_download_enqueued">تمت الإضافة إلى قائمة التنزيلات</string>
+    <string name="msg_download_duplicate">هذا التنزيل موجود بالفعل في القائمة</string>
+    <string name="msg_open_failed">لا يوجد تطبيق متوافق لفتح هذا الملف</string>
+    <string name="msg_deleted_successfully">تم حذف التنزيل</string>
+
+    <!-- Downloads Screen -->
+    <string name="downloads_title">التنزيلات</string>
+    <string name="downloads_subtab_queue">قائمة الانتظار</string>
+    <string name="downloads_subtab_history">السجل</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_active">نشط</string>
+    <string name="filter_queued">في الانتظار</string>
+    <string name="filter_videos">فيديو</string>
+    <string name="filter_audio">صوت</string>
+    <string name="filter_completed">مكتمل</string>
+    <string name="filter_failed">فشل</string>
+    <string name="filter_favorites">المفضلة</string>
+    <string name="downloads_empty_title">لا توجد تنزيلات بعد</string>
+    <string name="downloads_empty_desc">حلّل رابط فيديو في تبويب الرئيسية واختر صيغة لبدء التنزيل محلياً.</string>
+    <string name="label_concurrency">الحد الأقصى للتزامن</string>
+    <string name="label_queue_pos">ترتيب #%1$d</string>
+    <string name="label_eta">متبقٍ %1$s</string>
+    <string name="label_speed">%1$s</string>
+
+    <!-- Download Statuses -->
+    <string name="status_queued">في الانتظار</string>
+    <string name="status_preparing">جاري التجهيز…</string>
+    <string name="status_downloading">جاري التنزيل</string>
+    <string name="status_merging">جاري الدمج عبر FFmpeg…</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_failed">فشل</string>
+    <string name="status_cancelled">ملغى</string>
+
+    <!-- Completed File Details & Delete Dialog -->
+    <string name="dialog_file_details_title">تفاصيل الملف</string>
+    <string name="detail_title">العنوان</string>
+    <string name="detail_filename">اسم الملف</string>
+    <string name="detail_size">حجم الملف</string>
+    <string name="detail_duration">المدة</string>
+    <string name="detail_mime">نوع MIME</string>
+    <string name="detail_platform">المنصة</string>
+    <string name="detail_resolution">الجودة / الصيغة</string>
+    <string name="detail_date">تاريخ التنزيل</string>
+    <string name="detail_destination">مكان الحفظ</string>
+    <string name="detail_status">الحالة</string>
+    <string name="dialog_delete_title">حذف التنزيل؟</string>
+    <string name="dialog_delete_message">إزالة هذا العنصر من القائمة. يمكنك أيضاً حذف الملف المحفوظ من الجهاز.</string>
+    <string name="action_delete_record_only">من القائمة فقط</string>
+    <string name="action_delete_with_file">حذف الملف</string>
+
+    <!-- Phase 3: History, Library, Favorites, Storage -->
+    <string name="history_search_hint">ابحث بالعنوان أو الملف أو المنصة أو الصيغة…</string>
+    <string name="library_search_hint">ابحث في وسائطك المحلية…</string>
+    <string name="favorites_search_hint">ابحث في المفضلة…</string>
+    <string name="cd_search_clear">مسح البحث</string>
+    <string name="cd_more_actions">المزيد من الإجراءات</string>
+    <string name="cd_toggle_favorite">تبديل المفضلة</string>
+    <string name="cd_view_grid">التبديل إلى عرض الشبكة</string>
+    <string name="cd_view_list">التبديل إلى عرض القائمة</string>
+    <string name="cd_sort_menu">ترتيب السجل</string>
+    <string name="cd_refresh_library">تحديث المكتبة وفحص الملفات المفقودة</string>
+    <string name="cd_open_storage">إدارة التخزين</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_audio_artwork">أيقونة ملف صوتي</string>
+    <string name="sort_newest">الأحدث أولاً</string>
+    <string name="sort_oldest">الأقدم أولاً</string>
+    <string name="sort_largest">الأكبر حجماً</string>
+    <string name="sort_smallest">الأصغر حجماً</string>
+    <string name="sort_alphabetical">ترتيب أبجدي</string>
+    <string name="badge_missing_file">الملف مفقود</string>
+    <string name="badge_favorite">مفضل</string>
+    <string name="action_add_favorite">إضافة للمفضلة</string>
+    <string name="action_remove_favorite">إزالة من المفضلة</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="action_select_all">تحديد الكل</string>
+    <string name="action_clear_selection_short">إلغاء</string>
+    <string name="action_delete_selected">حذف المحدد (%1$d)</string>
+    <string name="action_refresh_library">تحديث المكتبة</string>
+    <string name="action_storage_manager">التخزين</string>
+    <string name="action_open_external">فتح بتطبيق خارجي</string>
+
+    <string name="library_title">مكتبة الوسائط</string>
+    <string name="library_tab_videos">فيديو</string>
+    <string name="library_tab_audio">صوت</string>
+    <string name="library_tab_favorites">المفضلة</string>
+    <string name="library_empty_videos_title">لا توجد فيديوهات بعد</string>
+    <string name="library_empty_videos_desc">ستظهر الفيديوهات المكتملة هنا تلقائياً للتشغيل والإدارة دون إنترنت.</string>
+    <string name="library_empty_audio_title">لا توجد ملفات صوتية بعد</string>
+    <string name="library_empty_audio_desc">نزّل مقاطع الصوت فقط لبناء مكتبة استماع محلية على جهازك.</string>
+    <string name="library_empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="library_empty_search_desc">جرّب كلمة بحث أخرى أو امسح عامل التصفية النشط.</string>
+
+    <string name="history_empty_title">سجل التنزيلات فارغ</string>
+    <string name="history_empty_desc">سيتم حفظ سجل التنزيلات المكتملة والفاشلة والملغاة هنا محلياً.</string>
+
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty_title">لا توجد عناصر مفضلة بعد</string>
+    <string name="favorites_empty_desc">اضغط على أيقونة النجمة على أي فيديو أو ملف صوتي للوصول السريع إليه هنا.</string>
+
+    <string name="dialog_rename_title">إعادة تسمية الملف</string>
+    <string name="dialog_rename_label">العنوان / اسم الملف الجديد</string>
+    <string name="dialog_rename_helper">سيتم الحفاظ على امتداد الملف تلقائياً.</string>
+    <string name="action_save">حفظ</string>
+
+    <string name="dialog_delete_media_title">إزالة عنصر الوسائط؟</string>
+    <string name="dialog_delete_media_batch_title">إزالة %1$d عناصر محددة؟</string>
+    <string name="dialog_delete_media_message">اختر ما إذا كنت تريد إزالة السجل فقط (مع بقاء الملف محفوظاً على الجهاز) أو حذف الملف نهائياً أيضاً.</string>
+    <string name="action_remove_record_only">إزالة السجل فقط</string>
+    <string name="action_delete_permanently">حذف الملف نهائياً</string>
+
+    <string name="dialog_clear_history_title">مسح سجل التنزيلات المكتملة؟</string>
+    <string name="dialog_clear_history_message">سيؤدي هذا إلى حذف السجلات المكتملة من التطبيق فقط. ستبقى جميع ملفات الفيديو والصوت محفوظة بأمان على جهازك.</string>
+    <string name="action_confirm_clear_history">مسح السجلات</string>
+
+    <string name="storage_title">إدارة التخزين</string>
+    <string name="storage_total_used">إجمالي الوسائط المسجلة</string>
+    <string name="storage_stat_total_files">الملفات</string>
+    <string name="storage_stat_videos">فيديو</string>
+    <string name="storage_stat_audio">صوت</string>
+    <string name="storage_stat_missing">مفقود</string>
+    <string name="storage_missing_banner">تم اكتشاف %1$d سجل لملف نُقل أو حُذف خارج التطبيق. يمكنك تحديث المكتبة أو إزالة هذه السجلات بأمان.</string>
+    <string name="storage_largest_files">أكبر الملفات</string>
+    <string name="storage_no_files">لا توجد ملفات وسائط محلية مسجلة بعد.</string>
+    <string name="storage_clear_history_card_title">تنظيف سجلات التنزيلات المكتملة</string>
+    <string name="storage_clear_history_card_desc">يزيل السجلات المكتملة من السجل دون حذف أي ملفات وسائط من الذاكرة.</string>
+    <string name="storage_selected_count">تم تحديد %1$d</string>
+    <string name="storage_summary_inline">%1$d ملف · %2$s</string>
+
+    <string name="settings_screen_title">الإعدادات</string>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_section_downloads">التنزيلات والتخزين</string>
+    <string name="settings_section_engine">المحرك المحلي</string>
+    <string name="settings_storage_row_title">إدارة التخزين</string>
+    <string name="settings_concurrency_desc">عدد التنزيلات النشطة بالتوازي (يوصى بـ 1)</string>
+    <string name="settings_stat_files">الملفات</string>
+    <string name="settings_stat_used">المستخدم</string>
+    <string name="settings_stat_parallel">التوازي</string>
+    <string name="settings_engine_local_chip">محلي بالكامل</string>
+    <string name="settings_storage_row_desc">فحص الملفات المسجلة وتوفير المساحة</string>
+    <string name="settings_language_desc">لغة الواجهة واتجاه العرض (LTR / RTL)</string>
+    <string name="settings_theme_desc">وضع المظهر في جميع الشاشات</string>
+    <string name="settings_concurrency_value">%1$d×</string>
+    <string name="msg_shared_invalid_url">لم يتم العثور على رابط فيديو عام صالح في النص المشترك.</string>
+    <string name="share_popup_title">تحميل سريع</string>
+    <string name="share_popup_preparing">جاري جلب معاينة الفيديو…</string>
+    <string name="share_popup_quality_label">اختر الجودة والصيغة</string>
+    <string name="share_popup_tab_video">فيديو</string>
+    <string name="share_popup_tab_hd_merge">HD (دمج)</string>
+    <string name="share_popup_tab_audio">صوت فقط</string>
+    <string name="share_popup_download_now">تحميل الآن</string>
+    <string name="share_popup_open_app">فتح التطبيق</string>
+
+    <!-- Player -->
+    <string name="player_cd_play">تشغيل</string>
+    <string name="player_cd_pause">إيقاف مؤقت</string>
+    <string name="player_cd_rewind">تقديم للخلف 10 ثوانٍ</string>
+    <string name="player_cd_forward">تقديم للأمام 10 ثوانٍ</string>
+    <string name="player_cd_fullscreen_enter">ملء الشاشة</string>
+    <string name="player_cd_fullscreen_exit">إنهاء ملء الشاشة</string>
+    <string name="player_error_title">تعذر تشغيل الملف</string>
+    <string name="player_error_unsupported">هذه الصيغة (%1$s) غير مدعومة في المشغل المدمج. جرّب فتح الملف بتطبيق وسائط خارجي.</string>
+    <string name="player_error_missing">تعذر الوصول إلى ملف الوسائط أو تم نقله من وحدة التخزين.</string>
+    <string name="player_error_generic">حدث خطأ أثناء التشغيل. يمكنك تجربة فتح الملف بتطبيق خارجي.</string>
+
+    <!-- Phase 3 Snackbars -->
+    <string name="msg_renamed_success">تمت إعادة التسمية إلى %1$s</string>
+    <string name="msg_rename_failed">تعذرت إعادة التسمية: %1$s</string>
+    <string name="msg_records_removed">تمت إزالة %1$d سجل وبقيت الملفات على الجهاز</string>
+    <string name="msg_files_deleted">تم حذف %1$d سجل و%2$d ملف</string>
+    <string name="msg_history_cleared">تم مسح %1$d سجل مكتمل مع الاحتفاظ بالملفات الفعلية.</string>
+    <string name="msg_sync_clean">تم تحديث المكتبة (تم فحص %1$d، جميع الملفات متاحة)</string>
+    <string name="msg_sync_missing">اكتمل الفحص: %1$d مفقود، %2$d مستعاد</string>
+    <string name="msg_added_favorite">تمت الإضافة إلى المفضلة</string>
+    <string name="msg_removed_favorite">تمت الإزالة من المفضلة</string>
+    <string name="msg_playback_unavailable">هذا الملف مفقود أو لا يمكن تشغيله محلياً</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_active_name">التنزيلات النشطة</string>
+    <string name="notif_channel_active_desc">تحديثات تقدم تنزيل الفيديو والصوت المحلي</string>
+    <string name="notif_channel_complete_name">تنبيهات التنزيلات</string>
+    <string name="notif_channel_complete_desc">إشعارات اكتمال أو فشل التنزيلات</string>
+    <string name="notif_preparing_title">جاري تجهيز التنزيل…</string>
+    <string name="notif_preparing_text">تشغيل محرك yt-dlp المحلي</string>
+    <string name="notif_completed_title">اكتمل التنزيل</string>
+    <string name="notif_failed_title">فشل التنزيل</string>
+
+    <!-- Warnings -->
+    <string name="warning_js_runtime_title">تنبيه بيئة JavaScript ليوتيوب</string>
+    <string name="warning_js_runtime_body">لم يتم العثور على بيئة تشغيل JavaScript محلية (مثل QuickJS) على هذا الجهاز. قد تكون بعض صيغ YouTube ناقصة أو غير متاحة حتى يتم تضمين QuickJS.</string>
+
+    <!-- Engine Diagnostics Sheet -->
+    <string name="sheet_engine_title">محرك الاستخراج والتنزيل المحلي</string>
+    <string name="diag_python_version">بيئة Python</string>
+    <string name="diag_ytdlp_status">محرك yt-dlp</string>
+    <string name="diag_ejs_status">حزمة yt-dlp-ejs</string>
+    <string name="diag_certifi_status">شهادات TLS (certifi)</string>
+    <string name="diag_js_runtime_status">بيئة JS (QuickJS/Deno/Node)</string>
+    <string name="diag_ffmpeg_status">FFmpeg الأصلي (16KB)</string>
+    <string name="diag_cpu_abi">معمارية المعالج</string>
+    <string name="diag_available">متاح</string>
+    <string name="diag_unavailable">غير مكتشف</string>
+    <string name="diag_not_initialized">جاري التهيئة…</string>
+    <string name="diag_ffmpeg_note">يقوم FFmpegKit الأصلي (بمحاذاة 16KB) بدمج مسارات الفيديو والصوت واستخراج M4A/MP3 محلياً داخل التطبيق.</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">التفضيلات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="lang_arabic">العربية (RTL)</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <!-- Extraction & Download Errors -->
+    <string name="error_title">خطأ في الاستخراج</string>
+    <string name="error_invalid_url">يرجى إدخال رابط فيديو عام صالح يبدأ بـ http أو https.</string>
+    <string name="error_unsupported_url">هذا الموقع أو صيغة الرابط غير مدعوم في محرك yt-dlp المحلي.</string>
+    <string name="error_network_unavailable">لا يوجد اتصال بالإنترنت أو تعذر الوصول إلى الخادم.</string>
+    <string name="error_timeout">انتهت مهلة الاستخراج قبل استجابة المصدر. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_cancelled">تم إلغاء العملية.</string>
+    <string name="error_private_unavailable">هذا الفيديو خاص أو مقيد أو محذوف أو غير متاح.</string>
+    <string name="error_unsupported_format">لم يتم العثور على صيغ متوافقة لهذا الفيديو.</string>
+    <string name="error_python_init">فشل تشغيل بيئة Python المضمنة على هذا الجهاز.</string>
+    <string name="error_ytdlp_init">تعذر تحميل حزمة yt-dlp المحلية.</string>
+    <string name="error_missing_metadata">لم ترجع الصفحة بيانات فيديو أو صيغاً صالحة.</string>
+    <string name="error_js_runtime">يلزم توفر بيئة تشغيل JavaScript محلية (مثل QuickJS) لفك تحدي YouTube على هذا الجهاز.</string>
+    <string name="error_json_parse">أعاد محرك الاستخراج استجابة غير قابلة للقراءة.</string>
+    <string name="error_generic">تعذر استخراج بيانات الفيديو. تحقق من الرابط وحاول مجدداً.</string>
+    <string name="dl_error_network">انقطع الاتصال بالشبكة أثناء التنزيل.</string>
+    <string name="dl_error_server">الخادم البعيد غير متاح مؤقتاً.</string>
+    <string name="dl_error_http">أعاد الخادم خطأ HTTP.</string>
+    <string name="dl_error_expired">انتهت صلاحية رابط البث أو رُفض الوصول (HTTP 403/410). أعد تحليل الرابط للمحاولة مجدداً.</string>
+    <string name="dl_error_ffmpeg_unavailable">مكتبة FFmpeg الأصلية غير متاحة على هذا الجهاز.</string>
+    <string name="dl_error_ffmpeg_failed">فشل FFmpeg أثناء دمج أو تحويل المسارات.</string>
+    <string name="dl_error_storage_full">لا توجد مساحة تخزين كافية لإكمال التنزيل.</string>
+    <string name="dl_error_storage_write">تعذر حفظ الملف النهائي في MediaStore.</string>
+    <string name="dl_error_interrupted">توقف مؤقتاً بسبب النظام أو انتهاء مهلة الخدمة الأمامية. اضغط استئناف للمتابعة.</string>
+    <string name="dl_error_rate_limited">قامت المنصة بتقييد الطلبات مؤقتاً (HTTP 429). انتظر قليلاً ثم أعد المحاولة.</string>
+    <string name="error_rate_limited">طلبات كثيرة جداً (HTTP 429). يرجى الانتظار قليلاً ثم المحاولة مجدداً.</string>
+    <string name="error_restricted_adult_content">تم الحظر: هذا الفيديو مصنف للبالغين (18+) أو يحتوي على محتوى إباحي ولا يمكن تحميله.</string>
+    <string name="dl_error_restricted_adult_content">تم حظر التحميل لأن هذا الفيديو يحتوي على محتوى للبالغين (18+) أو محتوى إباحي.</string>
+    <string name="dl_error_generic">فشل التنزيل. اضغط إعادة المحاولة للمتابعة.</string>
+
+    <!-- Phase 4: Local Diagnostics Report -->
+    <string name="settings_diag_report_title">تقرير التشخيص</string>
+    <string name="settings_diag_report_desc">عرض أو مشاركة أو مسح السجلات المحلية المنقحة</string>
+    <string name="sheet_diag_report_title">تقرير التشخيص المحلي</string>
+    <string name="sheet_diag_report_privacy">تبقى جميع السجلات على جهازك فقط. تتم إزالة ملفات تعريف الارتباط والرموز ومعاملات الروابط تلقائياً ولا يتم رفع أي بيانات.</string>
+    <string name="diag_report_empty">لا توجد أحداث تشخيصية مسجلة بعد.</string>
+    <string name="diag_report_events_count">%1$d حدث محلي</string>
+    <string name="action_share_report">مشاركة التقرير</string>
+    <string name="action_clear_logs">مسح السجلات</string>
+    <string name="msg_logs_cleared">تم مسح سجلات التشخيص المحلية</string>
+
+    <!-- Redesigned Home & Quick Actions -->
+    <string name="home_tagline_minimal">الصق رابط المقطع للتحميل خلال ثوانٍ</string>
+    <string name="empty_recent_hint">ستظهر تحميلاتك السابقة من الفيديو والصوت هنا بشكل صفوف مرتبة.</string>
+    <string name="action_download_video">تحميل الفيديو</string>
+    <string name="action_download_audio">تحميل الصوت</string>
+    <string name="action_download_watermark">تحميل مع العلامة المائية</string>
+    <string name="badge_watermarked">علامة مائية</string>
+    <string name="label_more_formats">كل الجودات والصيغ (%1$d)</string>
+    <string name="label_hide_formats">إخفاء الجودات</string>
+
+    <!-- Settings: Share App & Developer Info -->
+    <string name="settings_section_about">المشاركة وحول التطبيق</string>
+    <string name="settings_share_app_title">مشاركة التطبيق</string>
+    <string name="settings_share_app_desc">شارك التطبيق مع أصدقائك للتحميل من جميع منصات التواصل</string>
+    <string name="share_app_chooser_title">مشاركة التطبيق عبر</string>
+    <string name="share_app_message">عبر هذا التطبيق يمكنك تحميل مقاطع الفيديو والصوت من جميع منصات السوشيال ميديا مثل تيك توك، إنستقرام، سناب شات، يوتيوب، إكس (تويتر)، وفيسبوك بكل سهولة وسرعة!\n\nرابط التحميل من المتجر:\n%1$s</string>
+    <string name="settings_developer_title">معلومات المطور</string>
+    <string name="settings_developer_desc">نبذة عن المطور وإصدار التطبيق ورابط المتجر</string>
+    <string name="developer_dialog_title">معلومات المطور</string>
+    <string name="developer_label_studio">المطور</string>
+    <string name="developer_name">SmartTech</string>
+    <string name="developer_label_app">التطبيق</string>
+    <string name="developer_label_version">الإصدار</string>
+    <string name="developer_label_engine">المحرك</string>
+    <string name="developer_engine_value">محرك محلي yt-dlp + FFmpeg</string>
+    <string name="developer_note">تم تطوير هذا التطبيق لتوفير تجربة سريعة وآمنة ومحلية لحفظ مقاطع الفيديو والصوت من أشهر منصات التواصل الاجتماعي دون الحاجة لخادم خارجي.</string>
+    <string name="action_open_store">فتح المتجر</string>
+    <string name="msg_store_unavailable">تعذر فتح المتجر على هذا الجهاز.</string>
+    <string name="cd_open_settings">فتح الإعدادات</string>
+</resources>

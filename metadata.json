@@ -1,0 +1,6 @@
+{
+  "name": "Social Video Downloader",
+  "description": "Local Android video metadata extraction engine powered by yt-dlp via Chaquopy with bilingual English/Arabic RTL Material 3 UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,95 @@
+package com.smarttech.socialvideodownloader.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Gallery Porcelain Light Palette (Royal Indigo / Deep Violet / Crisp Teal accents)
+val IndigoLight = Color(0xFF4338CA)
+val OnIndigoLight = Color(0xFFFFFFFF)
+val IndigoContainerLight = Color(0xFFE6E9FD)
+val OnIndigoContainerLight = Color(0xFF1A165A)
+
+val VioletLight = Color(0xFF6D28D9)
+val OnVioletLight = Color(0xFFFFFFFF)
+val VioletContainerLight = Color(0xFFEEE8FD)
+val OnVioletContainerLight = Color(0xFF28105C)
+
+val TealAccentLight = Color(0xFF0D9488)
+val OnTealAccentLight = Color(0xFFFFFFFF)
+val TealContainerLight = Color(0xFFCCFBF1)
+val OnTealContainerLight = Color(0xFF115E59)
+
+val LightBackground = Color(0xFFF6F7FB)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFEDF0F7)
+val LightSurfaceContainerLowest = Color(0xFFFFFFFF)
+val LightSurfaceContainerLow = Color(0xFFFBFCFE)
+val LightSurfaceContainer = Color(0xFFFFFFFF)
+val LightSurfaceContainerHigh = Color(0xFFEEF1F8)
+val LightSurfaceContainerHighest = Color(0xFFE3E7F2)
+val LightOnBackground = Color(0xFF0E1220)
+val LightOnSurface = Color(0xFF0E1220)
+val LightOnSurfaceVariant = Color(0xFF5A647A)
+val LightOutline = Color(0xFFC9D1E2)
+val LightOutlineVariant = Color(0xFFE2E6F0)
+
+// Velvet Obsidian Dark Palette (Electric Indigo / Soft Violet / Luminous Teal accents)
+val IndigoDark = Color(0xFF8B9AFF)
+val OnIndigoDark = Color(0xFF11153F)
+val IndigoContainerDark = Color(0xFF262D66)
+val OnIndigoContainerDark = Color(0xFFE6E9FD)
+
+val VioletDark = Color(0xFFA78BFA)
+val OnVioletDark = Color(0xFF241252)
+val VioletContainerDark = Color(0xFF3A2575)
+val OnVioletContainerDark = Color(0xFFEDE9FE)
+
+val TealAccentDark = Color(0xFF2DD4BF)
+val OnTealAccentDark = Color(0xFF042F2E)
+val TealContainerDark = Color(0xFF114441)
+val OnTealContainerDark = Color(0xFFCCFBF1)
+
+val DarkBackground = Color(0xFF0B0D14)
+val DarkSurface = Color(0xFF10131D)
+val DarkSurfaceVariant = Color(0xFF1D2233)
+val DarkSurfaceContainerLowest = Color(0xFF080A0F)
+val DarkSurfaceContainerLow = Color(0xFF121622)
+val DarkSurfaceContainer = Color(0xFF161B29)
+val DarkSurfaceContainerHigh = Color(0xFF1E2436)
+val DarkSurfaceContainerHighest = Color(0xFF272E44)
+val DarkOnBackground = Color(0xFFF3F5FA)
+val DarkOnSurface = Color(0xFFF3F5FA)
+val DarkOnSurfaceVariant = Color(0xFF939EB6)
+val DarkOutline = Color(0xFF3E4761)
+val DarkOutlineVariant = Color(0xFF242B3E)
+
+// Semantic Status Colors
+val ErrorRedLight = Color(0xFFDC2626)
+val ErrorContainerLight = Color(0xFFFEE2E2)
+val OnErrorContainerLight = Color(0xFF7F1D1D)
+
+val ErrorRedDark = Color(0xFFF87171)
+val ErrorContainerDark = Color(0xFF3E1418)
+val OnErrorContainerDark = Color(0xFFFECACA)
+
+val WarningAmberLight = Color(0xFFB45309)
+val WarningContainerLight = Color(0xFFFEF3C7)
+val OnWarningContainerLight = Color(0xFF451A03)
+
+val WarningAmberDark = Color(0xFFFBBF24)
+val WarningContainerDark = Color(0xFF3B2608)
+val OnWarningContainerDark = Color(0xFFFDE68A)
+
+val SuccessGreenLight = Color(0xFF059669)
+val SuccessContainerLight = Color(0xFFD1FAE5)
+val SuccessGreenDark = Color(0xFF34D399)
+val SuccessContainerDark = Color(0xFF0A3B2E)
+
+// Platform accent tokens (kept for media badges across History/Library)
+val PlatformTikTokLight = Color(0xFF0891B2)
+val PlatformTikTokDark = Color(0xFF22D3EE)
+val PlatformInstagramLight = Color(0xFFDB2777)
+val PlatformInstagramDark = Color(0xFFF472B6)
+val PlatformYouTubeLight = Color(0xFFDC2626)
+val PlatformYouTubeDark = Color(0xFFF87171)
+val PlatformFacebookLight = Color(0xFF2563EB)
+val PlatformFacebookDark = Color(0xFF60A5FA)

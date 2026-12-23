@@ -1,11 +1,38 @@
-<div align="center">
+# Social Video Downloader (`com.smarttech.svd`)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+تطبيق أندرويد محلي لتحميل مقاطع الفيديو والصوت من منصات التواصل الاجتماعي، يعمل بالكامل على الجهاز عبر **yt-dlp** (Python 3.11 / Chaquopy) و**FFmpegKit** بدون أي خادم خارجي.
 
-  <h1>Built with AI Studio</h2>
+Native Android video & audio downloader powered by **yt-dlp** (Chaquopy / Python 3.11) and **16KB-aligned FFmpegKit** running strictly on-device with zero external backend.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## تحميل وتثبيت ملف APK على الهاتف / Download & Install APK
 
-</div>
+1. افتح قسم **Releases** في يمين الصفحة (أو عبر الرابط `../../releases/latest`).
+2. اضغط على ملف **`SocialVideoDownloader.apk`** لتحميله مباشرة على هاتفك الأندرويد (Android 7.0 فما فوق).
+3. افتح الملف لتثبيته (وعند الطلب، فعّل خيار السماح بالتثبيت من هذا المصدر).
+
+> يتم بناء وتحديث ملف **`SocialVideoDownloader.apk`** تلقائياً عبر GitHub Actions عند كل تحديث جديد للمستودع.
+
+---
+
+## أبرز المزايا / Key Features
+
+- **واجهة حديثة ثنائية اللغة**: دعم كامل للعربية (RTL) والإنجليزية (LTR) والمظهر الفاتح/الداكن.
+- **نافذة مشاركة منبثقة فورية**: عند مشاركة أي رابط من TikTok أو Instagram أو أي تطبيق آخر، تظهر نافذة معاينة وتحميل سريعة مع زر **فتح في التطبيق**.
+- **أزرار تحميل سريعة**: تحميل الفيديو، تحميل الصوت، وتحميل مع العلامة المائية (عند دعم المنصة)، بالإضافة إلى قائمة كاملة بجميع الصيغ والجودات.
+- **فلتر حماية المحتوى (18+)**: فحص تلقائي لبيانات الفيديو لمنع تحميل المقاطع المصنفة للبالغين أو المحتوى الإباحي.
+- **إدارة التنزيلات والمكتبة**: قائمة انتظار مع إيقاف مؤقت واستئناف، تحميل متزامن (1–3)، مشغل فيديو وصوت مدمج، المفضلة، وإدارة التخزين.
+- **الخصوصية الكاملة**: يعمل 100% محلياً على جهازك ويحفظ الملفات عبر Android MediaStore دون صلاحيات تخزين واسعة.
+
+---
+
+## البناء محلياً / Local Build
+
+```bash
+# Run unit & Robolectric tests
+./gradlew :app:testDebugUnitTest
+
+# Build APK
+./gradlew :app:assembleDebug
+```

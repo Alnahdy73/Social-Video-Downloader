@@ -1,0 +1,388 @@
+<resources>
+    <string name="app_name">Social Video Downloader</string>
+    <string name="app_subtitle_local">On-device yt-dlp + FFmpeg engine</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_extract">Extract</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Input & Actions -->
+    <string name="url_input_label">Video URL</string>
+    <string name="url_input_placeholder">https://example.com/watch?v=...</string>
+    <string name="action_paste_url">Paste URL</string>
+    <string name="action_clear_url">Clear URL</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="action_open">Open</string>
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_delete_file">Delete file</string>
+    <string name="action_remove_history">Remove entry</string>
+    <string name="action_details">Details</string>
+    <string name="action_clear_failed">Clear failed</string>
+    <string name="action_settings">Language &amp; Theme</string>
+    <string name="action_engine_info">Engine Status</string>
+    <string name="action_download_options">Download Options</string>
+    <string name="action_start_download">Start Download</string>
+    <string name="clipboard_empty">Clipboard is empty or contains no text</string>
+
+    <!-- States -->
+    <string name="empty_title">Ready to inspect and download</string>
+    <string name="empty_description">Paste a supported public HTTPS link above to extract metadata locally, pick a video or audio format, and save directly to your device.</string>
+    <string name="badge_local_python">Python 3.11 + yt-dlp</string>
+    <string name="badge_no_backend">Zero cloud backend</string>
+    <string name="badge_bilingual">EN / AR RTL</string>
+    <string name="loading_title">Extracting metadata locally…</string>
+    <string name="loading_subtitle">Running yt-dlp on device without downloading media</string>
+    <string name="home_supported_platforms">Supported platforms</string>
+    <string name="home_recent_downloads">Recent downloads</string>
+    <string name="action_view_all">View all (%1$d)</string>
+    <string name="badge_ready_to_download">Ready to download</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_instagram">Insta</string>
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_x">X</string>
+    <string name="platform_facebook">FB</string>
+
+    <!-- Video Metadata -->
+    <string name="cd_video_thumbnail">Video thumbnail preview</string>
+    <string name="cd_empty_illustration">Local video extraction engine illustration</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_platform">Platform</string>
+    <string name="label_uploader">Uploader</string>
+    <string name="label_unknown">Unknown</string>
+    <string name="label_formats_count">%1$d formats found</string>
+    <string name="label_size_unavailable">Size N/A</string>
+    <string name="label_resolution_unavailable">Resolution N/A</string>
+    <string name="label_approx_size">~%1$s</string>
+    <string name="label_fps">%1$s fps</string>
+    <string name="label_format_id">ID: %1$s</string>
+
+    <!-- Format Categories -->
+    <string name="tab_video_audio">Video + Audio (%1$d)</string>
+    <string name="tab_video_only">Video only (%1$d)</string>
+    <string name="tab_audio_only">Audio only (%1$d)</string>
+    <string name="badge_complete_stream">Complete</string>
+    <string name="badge_video_only_stream">Video only · No audio</string>
+    <string name="badge_audio_only_stream">Audio only</string>
+    <string name="badge_needs_ffmpeg">Merges via FFmpeg</string>
+    <string name="empty_category_formats">No formats available in this category.</string>
+
+    <!-- Format Selection Summary -->
+    <string name="selection_summary_title">Selected Stream Plan</string>
+    <string name="selection_progressive">Complete progressive video: %1$s</string>
+    <string name="selection_video_with_audio_pair">Video: %1$s + Audio: %2$s (FFmpeg merge)</string>
+    <string name="selection_video_only_no_audio">Video only: %1$s — auto-pairs best compatible audio for FFmpeg merge</string>
+    <string name="selection_audio_only">Audio only: %1$s</string>
+    <string name="selection_phase1_notice">Downloads run locally in the background and save directly via Android MediaStore.</string>
+    <string name="action_clear_selection">Clear selection</string>
+
+    <!-- Download Options Sheet -->
+    <string name="sheet_download_options_title">Download Options</string>
+    <string name="opt_container_label">Container format</string>
+    <string name="opt_destination_label">Save location</string>
+    <string name="opt_dest_movies">Movies (SocialVideoDownloader)</string>
+    <string name="opt_dest_music">Music (SocialVideoDownloader)</string>
+    <string name="opt_paired_audio_label">Paired audio track</string>
+    <string name="opt_auto_audio_none">No compatible audio-only track found</string>
+    <string name="opt_estimated_size">Estimated size</string>
+    <string name="opt_resume_note">Pause stops cleanly and preserves partial files for HTTP Range resume where the server supports it; otherwise Resume restarts safely.</string>
+    <string name="opt_ffmpeg_ready">FFmpeg native muxer ready (%1$s)</string>
+    <string name="opt_ffmpeg_missing">FFmpeg unavailable on this device/ABI — choose a complete Video + Audio stream instead.</string>
+    <string name="msg_download_enqueued">Added to download queue</string>
+    <string name="msg_download_duplicate">This exact download is already in the queue</string>
+    <string name="msg_open_failed">No compatible app found to open this file</string>
+    <string name="msg_deleted_successfully">Download removed</string>
+
+    <!-- Downloads Screen -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_subtab_queue">Queue</string>
+    <string name="downloads_subtab_history">History</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_queued">Queued</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_failed">Failed</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_desc">Analyze a video link on the Home tab and choose a format to start downloading locally.</string>
+    <string name="label_concurrency">Max concurrent</string>
+    <string name="label_queue_pos">Queue #%1$d</string>
+    <string name="label_eta">ETA %1$s</string>
+    <string name="label_speed">%1$s</string>
+
+    <!-- Download Statuses -->
+    <string name="status_queued">Queued</string>
+    <string name="status_preparing">Preparing…</string>
+    <string name="status_downloading">Downloading</string>
+    <string name="status_merging">Merging with FFmpeg…</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- Completed File Details & Delete Dialog -->
+    <string name="dialog_file_details_title">File Details</string>
+    <string name="detail_title">Title</string>
+    <string name="detail_filename">File name</string>
+    <string name="detail_size">File size</string>
+    <string name="detail_duration">Duration</string>
+    <string name="detail_mime">MIME type</string>
+    <string name="detail_platform">Platform</string>
+    <string name="detail_resolution">Quality / Format</string>
+    <string name="detail_date">Download date</string>
+    <string name="detail_destination">Storage location</string>
+    <string name="detail_status">Status</string>
+    <string name="dialog_delete_title">Delete download?</string>
+    <string name="dialog_delete_message">Remove this item from the queue. You can also delete the saved media file from your device.</string>
+    <string name="action_delete_record_only">List only</string>
+    <string name="action_delete_with_file">Delete file</string>
+
+    <!-- Phase 3: History, Library, Favorites, Storage -->
+    <string name="history_search_hint">Search title, file, platform, or format…</string>
+    <string name="library_search_hint">Search your local media…</string>
+    <string name="favorites_search_hint">Search favorites…</string>
+    <string name="cd_search_clear">Clear search</string>
+    <string name="cd_more_actions">More actions</string>
+    <string name="cd_toggle_favorite">Toggle favorite</string>
+    <string name="cd_view_grid">Switch to grid view</string>
+    <string name="cd_view_list">Switch to list view</string>
+    <string name="cd_sort_menu">Sort history</string>
+    <string name="cd_refresh_library">Refresh library and detect missing files</string>
+    <string name="cd_open_storage">Storage management</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_audio_artwork">Audio track icon</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_largest">Largest size</string>
+    <string name="sort_smallest">Smallest size</string>
+    <string name="sort_alphabetical">Alphabetical</string>
+    <string name="badge_missing_file">File missing</string>
+    <string name="badge_favorite">Favorite</string>
+    <string name="action_add_favorite">Add to favorites</string>
+    <string name="action_remove_favorite">Remove favorite</string>
+    <string name="action_clear_history">Clear history</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_clear_selection_short">Clear</string>
+    <string name="action_delete_selected">Delete selected (%1$d)</string>
+    <string name="action_refresh_library">Refresh library</string>
+    <string name="action_storage_manager">Storage</string>
+    <string name="action_open_external">Open externally</string>
+
+    <string name="library_title">Media Library</string>
+    <string name="library_tab_videos">Videos</string>
+    <string name="library_tab_audio">Audio</string>
+    <string name="library_tab_favorites">Favorites</string>
+    <string name="library_empty_videos_title">No downloaded videos yet</string>
+    <string name="library_empty_videos_desc">Completed video downloads will appear here automatically for offline playback and management.</string>
+    <string name="library_empty_audio_title">No downloaded audio yet</string>
+    <string name="library_empty_audio_desc">Extract audio-only streams to build your offline local listening library.</string>
+    <string name="library_empty_search_title">No matching media</string>
+    <string name="library_empty_search_desc">Try a different keyword or clear the active filter.</string>
+
+    <string name="history_empty_title">No download history</string>
+    <string name="history_empty_desc">Completed, failed, and cancelled downloads will be tracked here locally.</string>
+
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_desc">Tap the star icon on any video or audio item to keep quick access to it here.</string>
+
+    <string name="dialog_rename_title">Rename file</string>
+    <string name="dialog_rename_label">New title / file name</string>
+    <string name="dialog_rename_helper">The file extension will be preserved automatically.</string>
+    <string name="action_save">Save</string>
+
+    <string name="dialog_delete_media_title">Remove media item?</string>
+    <string name="dialog_delete_media_batch_title">Remove %1$d selected items?</string>
+    <string name="dialog_delete_media_message">Choose whether to remove only the history record (keeping the file on your device) or permanently delete the saved file as well.</string>
+    <string name="action_remove_record_only">Remove record only</string>
+    <string name="action_delete_permanently">Delete permanently</string>
+
+    <string name="dialog_clear_history_title">Clear completed history?</string>
+    <string name="dialog_clear_history_message">This removes completed download records from the app only. All physical video and audio files remain safely stored on your device.</string>
+    <string name="action_confirm_clear_history">Clear records</string>
+
+    <string name="storage_title">Storage Management</string>
+    <string name="storage_total_used">Total media tracked</string>
+    <string name="storage_stat_total_files">Files</string>
+    <string name="storage_stat_videos">Videos</string>
+    <string name="storage_stat_audio">Audio</string>
+    <string name="storage_stat_missing">Missing</string>
+    <string name="storage_missing_banner">Detected %1$d entry/entries whose file was moved or deleted outside the app. Refresh or remove those records safely.</string>
+    <string name="storage_largest_files">Largest files</string>
+    <string name="storage_no_files">No local media files tracked yet.</string>
+    <string name="storage_clear_history_card_title">Clean completed history records</string>
+    <string name="storage_clear_history_card_desc">Removes completed records from History without deleting any media files on disk.</string>
+    <string name="storage_selected_count">%1$d selected</string>
+    <string name="storage_summary_inline">%1$d files · %2$s</string>
+
+    <string name="settings_screen_title">Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_downloads">Downloads &amp; Storage</string>
+    <string name="settings_section_engine">Local Engine</string>
+    <string name="settings_storage_row_title">Storage Management</string>
+    <string name="settings_concurrency_desc">Parallel active downloads (1 recommended)</string>
+    <string name="settings_stat_files">Files</string>
+    <string name="settings_stat_used">Used</string>
+    <string name="settings_stat_parallel">Parallel</string>
+    <string name="settings_engine_local_chip">On-device</string>
+    <string name="settings_storage_row_desc">Inspect tracked files and free space</string>
+    <string name="settings_language_desc">Interface direction &amp; translations</string>
+    <string name="settings_theme_desc">Appearance mode across all screens</string>
+    <string name="settings_concurrency_value">%1$d×</string>
+    <string name="msg_shared_invalid_url">No valid public video link was found in the shared text.</string>
+    <string name="share_popup_title">Quick Download</string>
+    <string name="share_popup_preparing">Fetching video preview…</string>
+    <string name="share_popup_quality_label">Choose quality</string>
+    <string name="share_popup_tab_video">Video</string>
+    <string name="share_popup_tab_hd_merge">HD (FFmpeg)</string>
+    <string name="share_popup_tab_audio">Audio</string>
+    <string name="share_popup_download_now">Download Now</string>
+    <string name="share_popup_open_app">Open app</string>
+
+    <!-- Player -->
+    <string name="player_cd_play">Play</string>
+    <string name="player_cd_pause">Pause</string>
+    <string name="player_cd_rewind">Rewind 10 seconds</string>
+    <string name="player_cd_forward">Forward 10 seconds</string>
+    <string name="player_cd_fullscreen_enter">Enter fullscreen</string>
+    <string name="player_cd_fullscreen_exit">Exit fullscreen</string>
+    <string name="player_error_title">Unable to play file</string>
+    <string name="player_error_unsupported">This format (%1$s) is not supported by the built-in player. Try opening it with an external media app.</string>
+    <string name="player_error_missing">The media file could not be accessed or was moved from storage.</string>
+    <string name="player_error_generic">Playback error occurred. You can try opening the file externally.</string>
+
+    <!-- Phase 3 Snackbars -->
+    <string name="msg_renamed_success">Renamed to %1$s</string>
+    <string name="msg_rename_failed">Could not rename file: %1$s</string>
+    <string name="msg_records_removed">Removed %1$d record(s); files kept on device</string>
+    <string name="msg_files_deleted">Deleted %1$d record(s) and %2$d file(s)</string>
+    <string name="msg_history_cleared">Cleared %1$d completed record(s). Physical files preserved.</string>
+    <string name="msg_sync_clean">Library synced (%1$d checked, all files accessible)</string>
+    <string name="msg_sync_missing">Sync complete: %1$d missing, %2$d restored</string>
+    <string name="msg_added_favorite">Added to favorites</string>
+    <string name="msg_removed_favorite">Removed from favorites</string>
+    <string name="msg_playback_unavailable">This file is missing or cannot be played locally</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_active_name">Active Downloads</string>
+    <string name="notif_channel_active_desc">Progress updates for local video and audio downloads</string>
+    <string name="notif_channel_complete_name">Download Alerts</string>
+    <string name="notif_channel_complete_desc">Notifications when downloads finish or fail</string>
+    <string name="notif_preparing_title">Preparing download…</string>
+    <string name="notif_preparing_text">Initializing local yt-dlp engine</string>
+    <string name="notif_completed_title">Download completed</string>
+    <string name="notif_failed_title">Download failed</string>
+
+    <!-- Warnings -->
+    <string name="warning_js_runtime_title">YouTube JavaScript Runtime Notice</string>
+    <string name="warning_js_runtime_body">No local JavaScript runtime binary (e.g., QuickJS) was detected on this device. Some YouTube formats may be missing or unavailable until QuickJS is bundled.</string>
+
+    <!-- Engine Diagnostics Sheet -->
+    <string name="sheet_engine_title">Local Extraction &amp; Download Engine</string>
+    <string name="diag_python_version">Python Runtime</string>
+    <string name="diag_ytdlp_status">yt-dlp Engine</string>
+    <string name="diag_ejs_status">yt-dlp-ejs Bundle</string>
+    <string name="diag_certifi_status">TLS Certificates (certifi)</string>
+    <string name="diag_js_runtime_status">JS Runtime (QuickJS/Deno/Node)</string>
+    <string name="diag_ffmpeg_status">FFmpeg Native (16KB)</string>
+    <string name="diag_cpu_abi">Primary CPU ABI</string>
+    <string name="diag_available">Available</string>
+    <string name="diag_unavailable">Not detected</string>
+    <string name="diag_not_initialized">Initializing…</string>
+    <string name="diag_ffmpeg_note">Native FFmpegKit (16KB aligned) handles stream muxing and M4A/MP3 audio extraction in-process without relying on Python ffmpeg wrappers.</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Preferences</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="lang_arabic">العربية (RTL)</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Extraction & Download Errors -->
+    <string name="error_title">Extraction Error</string>
+    <string name="error_invalid_url">Please enter a valid public HTTP/HTTPS video URL.</string>
+    <string name="error_unsupported_url">This website or URL format is not supported by the local yt-dlp engine.</string>
+    <string name="error_network_unavailable">No internet connection is available or the remote host could not be reached.</string>
+    <string name="error_timeout">Extraction timed out before the host responded. Please try again.</string>
+    <string name="error_cancelled">Operation was cancelled.</string>
+    <string name="error_private_unavailable">This video is private, age-restricted, login-required, removed, or unavailable.</string>
+    <string name="error_unsupported_format">No compatible downloadable formats were returned for this video.</string>
+    <string name="error_python_init">The embedded Python engine failed to initialize on this device.</string>
+    <string name="error_ytdlp_init">The local yt-dlp package could not be loaded.</string>
+    <string name="error_missing_metadata">The page did not expose valid video metadata or streams.</string>
+    <string name="error_js_runtime">A local JavaScript runtime (such as QuickJS) is required to solve YouTube\'s challenge on this device.</string>
+    <string name="error_json_parse">The extraction engine returned an unreadable response.</string>
+    <string name="error_generic">Failed to extract video metadata. Please verify the link and try again.</string>
+    <string name="dl_error_network">Network interrupted during download.</string>
+    <string name="dl_error_server">Remote server is temporarily unavailable.</string>
+    <string name="dl_error_http">Remote server returned an HTTP error.</string>
+    <string name="dl_error_expired">Stream link expired or access forbidden (HTTP 403/410). Re-analyze the link to retry.</string>
+    <string name="dl_error_ffmpeg_unavailable">FFmpeg native library is unavailable on this device.</string>
+    <string name="dl_error_ffmpeg_failed">FFmpeg failed while merging or converting streams.</string>
+    <string name="dl_error_storage_full">Not enough free storage space to complete the download.</string>
+    <string name="dl_error_storage_write">Failed to save the finalized file to MediaStore.</string>
+    <string name="dl_error_interrupted">Paused after app process or system foreground timeout. Tap Resume to continue.</string>
+    <string name="dl_error_rate_limited">The platform temporarily rate-limited this download (HTTP 429). Wait briefly and retry.</string>
+    <string name="error_rate_limited">Too many requests (HTTP 429). Please wait a moment and try again.</string>
+    <string name="error_restricted_adult_content">Blocked: This video is rated 18+ or contains explicit adult content and cannot be downloaded.</string>
+    <string name="dl_error_restricted_adult_content">Download blocked because this video contains 18+ or explicit adult content.</string>
+    <string name="dl_error_generic">Download failed. Tap Retry to try again.</string>
+
+    <!-- Phase 4: Local Diagnostics Report -->
+    <string name="settings_diag_report_title">Diagnostic Report</string>
+    <string name="settings_diag_report_desc">View, share, or clear redacted on-device logs</string>
+    <string name="sheet_diag_report_title">Local Diagnostic Report</string>
+    <string name="sheet_diag_report_privacy">All logs stay on your device. Cookies, tokens, and URL query strings are automatically redacted. Nothing is uploaded automatically.</string>
+    <string name="diag_report_empty">No diagnostic events recorded yet.</string>
+    <string name="diag_report_events_count">%1$d local event(s)</string>
+    <string name="action_share_report">Share report</string>
+    <string name="action_clear_logs">Clear logs</string>
+    <string name="msg_logs_cleared">Local diagnostic logs cleared</string>
+
+    <!-- Redesigned Home & Quick Actions -->
+    <string name="home_tagline_minimal">Paste a link to save in seconds</string>
+    <string name="empty_recent_hint">Your downloaded videos and audio will appear here as neat rows.</string>
+    <string name="action_download_video">Download Video</string>
+    <string name="action_download_audio">Download Audio</string>
+    <string name="action_download_watermark">Download with Watermark</string>
+    <string name="badge_watermarked">Watermark</string>
+    <string name="label_more_formats">All qualities &amp; formats (%1$d)</string>
+    <string name="label_hide_formats">Hide qualities</string>
+
+    <!-- Settings: Share App & Developer Info -->
+    <string name="settings_section_about">Share &amp; About</string>
+    <string name="settings_share_app_title">Share App</string>
+    <string name="settings_share_app_desc">Invite friends to download from all social platforms</string>
+    <string name="share_app_chooser_title">Share app via</string>
+    <string name="share_app_message">With this app you can download videos and audio from all social media platforms including TikTok, Instagram, Snapchat, YouTube, X, and Facebook quickly and easily!\n\nDownload it from the store:\n%1$s</string>
+    <string name="settings_developer_title">Developer Info</string>
+    <string name="settings_developer_desc">About the developer, app version, and store link</string>
+    <string name="developer_dialog_title">Developer Info</string>
+    <string name="developer_label_studio">Developer</string>
+    <string name="developer_name">SmartTech</string>
+    <string name="developer_label_app">Application</string>
+    <string name="developer_label_version">Version</string>
+    <string name="developer_label_engine">Engine</string>
+    <string name="developer_engine_value">On-device yt-dlp + FFmpeg</string>
+    <string name="developer_note">Built to provide fast, private, on-device video and audio saving across popular social platforms without requiring an external server.</string>
+    <string name="action_open_store">Open Store</string>
+    <string name="msg_store_unavailable">Could not open the app store on this device.</string>
+    <string name="cd_open_settings">Open settings</string>
+</resources>
